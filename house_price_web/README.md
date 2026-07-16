@@ -76,5 +76,5 @@ http://127.0.0.1:5000/
 ---
 
 ## 👨‍💻 Author
-Jino Comedia  
+Jerick T. Comedia  
 Aspiring Data Scientist | Python Developer
