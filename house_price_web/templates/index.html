@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="card">
+    <h1>🏠 House Price Predictor</h1>
+
+    <form action="/predict" method="POST">
+        <input type="number" name="bedrooms" placeholder="Bedrooms" required>
+        <input type="number" name="bathrooms" placeholder="Bathrooms" required>
+        <input type="number" name="floor" placeholder="Floor Area" required>
+        <input type="number" name="land" placeholder="Land Area" required>
+
+        <button type="submit">Predict Price</button>
+    </form>
+</div>
+
+</body>
+</html>
